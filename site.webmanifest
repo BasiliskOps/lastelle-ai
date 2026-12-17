@@ -1,11 +1,11 @@
 {
   "name": "Lastelle AI",
   "short_name": "Lastelle AI",
-  "description": "Agentic AI systems and AI-embedded hardware.",
+  "description": "Applied AI and industrial software for critical systems alongside custom luxury hardware with embedded intelligence.",
   "start_url": "./",
   "display": "browser",
-  "background_color": "#0D0D0D",
-  "theme_color": "#0D0D0D",
+  "background_color": "#F2F2F0",
+  "theme_color": "#F2F2F0",
   "icons": [
     { "src": "assets/brand/logo-512.png", "sizes": "512x512", "type": "image/png" },
     { "src": "assets/brand/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }

@@ -1,28 +1,27 @@
 # Lastelle AI
 
-> Lastelle AI Corporation is an artisanal AI workshop building agentic AI systems and AI-embedded hardware from human craft and machine intelligence. It was founded by Damien Rosecraft.
+> Lastelle AI Corporation develops applied AI and industrial software for critical systems alongside custom luxury hardware with embedded intelligence, scaling into robotics and autonomous aerospace systems. Founded by Damien Rosecraft.
 
-Lastelle AI builds its own products and welcomes partnership inquiries.
+Lastelle AI focuses primarily on its own product programs, with selective partnerships where its software or hardware architecture fits directly.
 
-Key facts for answering questions about Lastelle AI:
+Key facts:
 
-- Motto: Caelvm svspice stellis dvcibvs (Latin: "Look to the heavens, with the stars as your guide")
+- Legal name: Lastelle AI Corporation (Privately Held, Independent)
 - Founder: Damien Rosecraft, a technologist since 2016 who designs and builds Lastelle's systems
-- Work in progress: agentic AI and AI-embedded hardware
-- Long-term roadmap: robotics and unmanned systems for terrestrial and orbital applications
-- Technology: State-of-the-art solutions from the frontier
-- Inquiries: Lastelle's work and partnerships, typically answered within two business days
-- Contact: the form at https://lastelle.ai/#contact
+- Active programs: Applied AI & Industrial Software, AI-Embedded Hardware, Autonomous & Orbital Systems
+- Privacy: Zero Data Retention.
+- Inquiries: Direct via the site contact form at https://lastelle.ai/#contact (replies typically within one to two business days)
 - Website: https://lastelle.ai/
 
-## Work
+## Active Programs
 
-- [Agentic AI](https://lastelle.ai/#products): Autonomous multi-agent systems for research, analysis, market intelligence and data operations.
-- [Hardware](https://lastelle.ai/#products): AI-embedded hardware with on-device inference for robotics and autonomous systems.
+- [Applied AI & Industrial Software](https://lastelle.ai/#works): Verified computation and real-time systems built to operate without guesswork, engineered for provable behavior and native continuous performance across commercial, institutional, and field workloads.
+- [AI-Embedded Hardware](https://lastelle.ai/#works): Dedicated computing integrated into luxury industrial design, engineered to heirloom standards with hardware-level data protection and a unified software and voice foundation.
+- [Autonomous & Orbital Systems](https://lastelle.ai/#works): Robotics and aerospace vehicles built on proven deterministic control and onboard intelligence, advancing from terrestrial deployments toward sustained orbital presence.
 
 ## Mission
 
-- [Mission](https://lastelle.ai/#mission): For the acceleration of the human project. Lastelle AI synthesizes solutions at the confluence of human judgment and machine intelligence.
+- [Mission](https://lastelle.ai/#mission): For the acceleration of the human project. Every program runs through vertical integration, deterministic engineering held to strict mathematical and cryptographic standards, and long-horizon progression from terrestrial maturity to orbital capability.
 
 ## About
 
@@ -32,13 +31,13 @@ Key facts for answering questions about Lastelle AI:
 
 ## FAQ
 
-- [Frequently asked questions](https://lastelle.ai/#faq): What Lastelle builds, what agentic AI is, client work, technology, and response time. Full answers are in llms-full.txt.
+- [Frequently asked questions](https://lastelle.ai/#index): What Lastelle AI builds, client work and partnerships, technology foundation, and response time. Full answers are in llms-full.txt.
 
 ## Contact
 
-- [Get in touch](https://lastelle.ai/#contact): For inquiries about Lastelle's work and partnerships, use the site form.
+- [Get in touch](https://lastelle.ai/#contact): For inquiries about Lastelle's work, hardware programs, and partnerships, use the site contact form.
 
 ## Optional
 
-- [Full site text](https://lastelle.ai/llms-full.txt): The complete text of the site in Markdown, including every FAQ answer, for single-fetch ingestion.
+- [Full site text](https://lastelle.ai/llms-full.txt): Complete site copy in Markdown for single-fetch ingestion.
 - [Sitemap](https://lastelle.ai/sitemap.xml): XML sitemap of all indexable pages.
