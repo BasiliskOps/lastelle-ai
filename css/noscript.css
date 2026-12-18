@@ -1,0 +1,10 @@
+/* Graceful no-JS fallback under strict CSP (no inline styles) */
+html.is-entering,
+html.is-entering body {
+  background-color: var(--bg);
+  overflow: auto;
+}
+
+.void-curtain {
+  display: none !important;
+}

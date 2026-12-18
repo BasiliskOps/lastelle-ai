@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="is-entering">
 <head>
   <meta charset="utf-8" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; form-action 'self' mailto:; base-uri 'none'; object-src 'none'" />
@@ -10,7 +10,7 @@
   <meta name="author" content="Damien Rosecraft" />
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
   <link rel="canonical" href="https://lastelle.ai/" />
-  <meta name="theme-color" content="#F2F2F0" />
+  <meta name="theme-color" content="#000000" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Lastelle AI" />
   <meta property="og:locale" content="en_US" />
@@ -36,9 +36,13 @@
   <link rel="alternate" type="text/markdown" title="Full site text for LLMs" href="llms-full.txt" />
   <link rel="me" href="https://x.com/clangnosis" />
   <link rel="me" href="https://www.linkedin.com/in/thirdechelon" />
+  <link rel="preload" href="assets/brand/lastelle-logo-standalone-white.png" as="image" type="image/png" fetchpriority="high" />
   <link rel="preload" href="assets/fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="lastelle-wordmark-logo-black-4096.png" as="image" type="image/png" fetchpriority="high" />
   <link rel="preload" href="assets/plates/sovereign-plate.webp" as="image" type="image/webp" fetchpriority="high" />
+  <link rel="preload" href="assets/brand/lastelle-logo-standalone-black.png" as="image" type="image/png" />
   <link rel="stylesheet" href="css/site.css" />
+  <noscript><link rel="stylesheet" href="css/noscript.css" /></noscript>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -227,6 +231,23 @@
   </script>
 </head>
 <body>
+
+  <!-- Arrival Void & Magnetospheric Horizontal Reveal (exact official standalone white logo) -->
+  <div id="void-curtain" class="void-curtain" aria-hidden="true">
+    <canvas id="void-canvas" class="void-canvas"></canvas>
+    <div class="void-logo-stage">
+      <img
+        id="void-logo-img"
+        src="assets/brand/lastelle-logo-standalone-white.png"
+        alt=""
+        width="2048"
+        height="4467"
+        decoding="sync"
+        fetchpriority="high"
+        class="void-logo-img"
+      />
+    </div>
+  </div>
 
   <header class="topbar" id="masthead">
     <div class="wrap topbar-inner">
@@ -454,7 +475,7 @@
                 alt="Architectural gravure plate of a dark obsidian-titanium coastal monolith with brushed-bronze celestial rings approached by an axial travertine walkway flanked by classical statues of Minerva and Urania above Atlantic surf beneath a micro-guilloche sky"
                 width="1248"
                 height="832"
-                loading="lazy"
+                decoding="async"
                 class="about-plate"
               />
             </figure>
@@ -586,7 +607,7 @@
         alt=""
         width="1344"
         height="507"
-        loading="lazy"
+        decoding="async"
         class="footer-plate"
       />
     </div>
@@ -605,6 +626,7 @@
     </div>
   </footer>
 
+  <script src="js/intro.js" defer></script>
   <script src="js/site.js" defer></script>
 </body>
 </html>

@@ -7,6 +7,9 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
   Cross-Origin-Opener-Policy: same-origin
 
+/assets/brand/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
 /assets/plates/*
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 
